@@ -1,5 +1,7 @@
 # WiFo-MiWorld
 
+> **News:** The WiFo-MiWorld paper has been accepted by the *Journal of Communications and Information Networks (JCIN)* and selected as the cover article for this issue. The paper is available on [arXiv](https://arxiv.org/abs/2612.04901).
+
 WiFo-MiWorld is a multimodal sensing and communication world model for future RGB, CSI, and vehicle trajectory prediction. This release provides inference code and trained checkpoints for two variants.
 
 | Variant | Backbone | Checkpoint |
